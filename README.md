@@ -1,22 +1,41 @@
 # Aarav Singh
 
+**B.Tech in Computer Science and Engineering** · VIT Chennai · [aaravsingh.online](https://aaravsingh.online)
+
 Systems Engineering / Computational Mathematics / Software Development
 
-I’m studying Computer Science and Engineering at VIT Chennai (B.Tech). I’m interested in how software interacts with physical systems, from filtering noisy sensor readings to controlling motion.
+I like working on problems where a mathematical model meets real hardware. In ELSA-X, that meant filtering noisy IMU readings and experimenting with Stewart platforms.
 
 ## Selected work
 
-- **ELSA-X** — I built ESP32-based thrust vector and motion controllers using IMU feedback, Kalman filters and PID control. I also worked with Stewart platforms and wrote control interfaces in Java and Python. ELSA-X won first place at district and regional DST competitions.
-- **QSecure 2.0** — I built a framework to compare the latency and communication overhead of X25519, ML-KEM-768 and a software simulation of BB84. The simulation uses Cascade for error reconciliation and Toeplitz hashing for privacy amplification.
-- **EdgeFusion** — I used Mars terrain datasets to explore distributed computing for autonomous systems. The project combines real-time telemetry, WebSockets, UDP and resource monitoring.
-- **ProofPass** *(in development)* — I’m working on a way for students to store and share digitally signed credentials. The design uses a blockchain registry to check issuers and credential status.
+### ELSA-X
+`ESP32` `Kalman filtering` `PID control` `Java` `Python`
 
-## Tools
+I built a series of thrust vector and motion control systems. The controllers use filtered IMU readings to adjust actuator commands. I also wrote the control software and graphical interfaces in Java and Python.
 
-- **Languages** — Python, C, C++, Java, JavaScript, MATLAB and SQL. I’m learning Rust and R.
-- **Web** — Flask, React, Next.js, REST APIs and WebSockets.
-- **Hardware** — ESP32, Raspberry Pi and IMU sensors.
+**First place** at both district and regional DST competitions.
 
-I also run a Linux server for Docker applications and local models with Ollama. I use Nginx and Caddy as reverse proxies, Tailscale for remote access and systemd to manage services.
+### QSecure 2.0
+`X25519` `ML-KEM-768` `BB84 simulation`
 
-[aaravsingh.online](https://aaravsingh.online)
+I built a benchmark to compare how long each approach takes to establish a key and how much data the two parties exchange. The BB84 implementation runs entirely in software, with Cascade for error reconciliation and Toeplitz hashing for privacy amplification.
+
+### EdgeFusion
+`Distributed systems` `WebSockets` `UDP`
+
+I used Mars terrain datasets to explore distributed computing for autonomous systems, tracking real-time telemetry alongside resource usage across the system.
+
+## Currently building
+
+**ProofPass** is a way for students to store and share digitally signed credentials. The design lets a verifier check the issuer and the credential’s current status against a blockchain registry.
+
+## Tools I use
+
+| Area | Tools |
+| :--- | :--- |
+| Languages | Python, C, C++, Java, JavaScript, MATLAB, SQL |
+| Web | Flask, React, Next.js, REST APIs, WebSockets |
+| Embedded | ESP32, Raspberry Pi, IMU sensors |
+| Self-hosting | Linux, Docker, Nginx, Caddy, Tailscale, systemd, Ollama |
+
+Currently learning **Rust** and **R**.
